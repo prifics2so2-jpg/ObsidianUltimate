@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "obsidianultimate",
+  "version": "${version}",
+  "name": "Obsidian Ultimate",
+  "description": "A powerful purple obsidian armor and tool set with lava and fall protection.",
+  "authors": [
+    "Obsidian Ultimate"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.obsidianultimate.ObsidianUltimate"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

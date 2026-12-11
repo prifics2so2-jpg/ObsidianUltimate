@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "III",
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "obsidianultimate:obsidian_ingot"
+    }
+  },
+  "result": {
+    "id": "obsidianultimate:obsidian_leggings",
+    "count": 1
+  }
+}
